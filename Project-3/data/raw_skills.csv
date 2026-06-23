@@ -1,0 +1,13 @@
+role,skills
+Frontend Developer,"html,css,javascript,react,tailwind,figma,typescript"
+Backend Developer,"nodejs,python,java,sql,rest-api,mongodb,docker"
+Full Stack Developer,"html,css,javascript,react,nodejs,mongodb,rest-api,git"
+Data Scientist,"python,sql,machine-learning,tensorflow,pandas,statistics,data-analysis"
+DevOps Engineer,"aws,docker,kubernetes,linux,ci-cd,git,bash,terraform"
+AI Engineer,"python,machine-learning,tensorflow,nlp,deep-learning,pytorch,statistics"
+Mobile Developer,"react-native,flutter,swift,kotlin,javascript,firebase"
+Cloud Architect,"aws,azure,gcp,docker,kubernetes,networking,terraform,security"
+Cybersecurity Analyst,"networking,linux,ethical-hacking,security,python,bash,cryptography"
+Database Administrator,"sql,mongodb,postgresql,redis,data-modeling,performance-tuning"
+Systems Administrator,"linux,bash,networking,docker,virtualization,windows-server"
+Blockchain Developer,"solidity,javascript,web3,ethereum,smart-contracts,cryptography"

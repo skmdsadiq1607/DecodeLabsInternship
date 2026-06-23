@@ -1,0 +1,11 @@
+{
+  "name": "tech-recommender",
+  "version": "1.0.0",
+  "description": "Project 3: AI Recommendation System — a Tech Stack Recommender",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
